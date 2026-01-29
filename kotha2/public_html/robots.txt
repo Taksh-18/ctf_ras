@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /config/
+# Legacy backup folder - RESTRICTED ACCESS
+Disallow: /dev/madrigal_legacy/

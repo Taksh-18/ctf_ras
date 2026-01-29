@@ -1,0 +1,8 @@
+emp_id,username,full_name,dept,status,notes
+101,g.fring,Gustavo Fring,Administration,Active,Do not contact directly.
+102,m.ehrmantraut,Mike Ehrmantraut,Security,Active,
+103,l.rodarte,Lydia Rodarte-Quayle,Logistics,Active,
+104,j.pinkman,Jesse Pinkman,Production,Terminated,
+105,w.white,Walter White,Production,Active,Legacy_Pass_Reset_Pending
+106,t.salamanca,Tuco Salamanca,Distribution,Deceased,
+flag{EMPLOYEE_DIRECTORY}

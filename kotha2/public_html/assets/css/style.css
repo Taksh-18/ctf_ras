@@ -1,0 +1,29 @@
+/* /public_html/assets/css/style.css */
+.blume-bg {
+    background-color: #0d1117;
+    background-image: linear-gradient(0deg, transparent 24%, rgba(255, 255, 255, .05) 25%, rgba(255, 255, 255, .05) 26%, transparent 27%, transparent 74%, rgba(255, 255, 255, .05) 75%, rgba(255, 255, 255, .05) 76%, transparent 77%, transparent), linear-gradient(90deg, transparent 24%, rgba(255, 255, 255, .05) 25%, rgba(255, 255, 255, .05) 26%, transparent 27%, transparent 74%, rgba(255, 255, 255, .05) 75%, rgba(255, 255, 255, .05) 76%, transparent 77%, transparent);
+    background-size: 50px 50px;
+}
+
+.blume-text {
+    color: #0dcaf0; /* Cyan/Blue electric look */
+    letter-spacing: 3px;
+}
+
+.btn-blume {
+    background-color: #0dcaf0;
+    color: #000;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-blume:hover {
+    background-color: #0aa2c0;
+    color: #fff;
+    box-shadow: 0 0 15px #0dcaf0;
+}
+
+.card {
+    border-radius: 0;
+    border: 1px solid rgba(13, 202, 240, 0.3);
+}
